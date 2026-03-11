@@ -1,0 +1,40 @@
+.dashboard-container{
+padding:40px;
+background:#f4f6f9;
+min-height:80vh;
+text-align:center;
+}
+
+.dashboard-container h1{
+margin-bottom:40px;
+}
+
+.dashboard-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+max-width:800px;
+margin:auto;
+}
+
+.dash-card{
+background:#0f2027;
+color:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0px 10px 25px rgba(0,0,0,0.3);
+}
+
+.dash-card p{
+font-size:30px;
+margin-top:10px;
+font-weight:bold;
+}
+
+.toxic{
+background:#c0392b;
+}
+
+.safe{
+background:#27ae60;
+}
